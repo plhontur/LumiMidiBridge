@@ -26,8 +26,14 @@ jobs:
       - name: Build Debug APK
         run: gradle assembleDebug
 
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk "app/build/outputs/apk/debug/LUMI Bridge.apk"
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Lumi Bridge
           path: app/build/outputs/apk/debug/LUMI Bridge.apk
+```[cite: 12]
+
+<FollowUp label="Want me to handle any APK filename inside app/build/outputs/apk/debug automatically?" query="Yes, update the Rename APK step in build.yml to copy whichever .apk Gradle outputs to LUMI Bridge.apk."/>
