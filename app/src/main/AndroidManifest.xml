@@ -30,14 +30,3 @@
         <activity
             android:name=".MainActivity"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-    </application>
-
-</manifest>
-```[cite: 4]
-
-One small gotcha with the adaptive XML from step 1: if you create `mipmap-anydpi-v26/ic_launcher.xml` pointing to `@mipmap/ic_launcher` as the foreground, that can cause a circular resource reference in AAPT[cite: 2, 4]. Either keep `ic_launcher.png` in the `mipmap-*` folders and omit `mipmap-anydpi-v26/ic_launcher.xml`, or put your foreground drawable at a separate name like `app/src/main/res/drawable/ic_launcher_foreground.png` and reference `@drawable/ic_launcher_foreground` in the XML.
