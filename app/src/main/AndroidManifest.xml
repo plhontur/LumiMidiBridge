@@ -23,7 +23,7 @@
     <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
 
     <application
-        android:label="LUMI MIDI Bridge"
+        android:label="LUMI Bridge"
         android:theme="@android:style/Theme.Material.Light">
         <activity
             android:name=".MainActivity"
