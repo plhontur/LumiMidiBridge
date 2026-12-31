@@ -24,8 +24,8 @@
 
     <application
         android:label="LUMI Bridge"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher"
+        android:icon="@mipmap/lumi"
+        android:roundIcon="@mipmap/lumi"
         android:theme="@android:style/Theme.Material.Light">
         <activity
             android:name=".MainActivity"
