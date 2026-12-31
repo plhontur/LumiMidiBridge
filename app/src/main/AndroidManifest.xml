@@ -24,6 +24,8 @@
 
     <application
         android:label="LUMI Bridge"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
         android:theme="@android:style/Theme.Material.Light">
         <activity
             android:name=".MainActivity"
@@ -34,4 +36,8 @@
             </intent-filter>
         </activity>
     </application>
+
 </manifest>
+```[cite: 4]
+
+One small gotcha with the adaptive XML from step 1: if you create `mipmap-anydpi-v26/ic_launcher.xml` pointing to `@mipmap/ic_launcher` as the foreground, that can cause a circular resource reference in AAPT[cite: 2, 4]. Either keep `ic_launcher.png` in the `mipmap-*` folders and omit `mipmap-anydpi-v26/ic_launcher.xml`, or put your foreground drawable at a separate name like `app/src/main/res/drawable/ic_launcher_foreground.png` and reference `@drawable/ic_launcher_foreground` in the XML.
